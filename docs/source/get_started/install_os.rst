@@ -32,6 +32,7 @@ Unterstützte Modelle und OS-Versionen
   - **Bookworm Desktop** (|link_bookwarm_250513|)
   - **Kali Linux**
   - **Ubuntu Desktop 26.10**
+  - **RetroPie** (nur Raspberry Pi 4B, 3B / 3B+ und Zero 2 W – für Raspberry Pi 5 gibt es kein RetroPie-Image; verwenden Sie das offizielle RetroPie-Image für Ihre Platine statt Raspberry Pi Imager)
 
     Raspberry Pi OS läuft auf jeder unterstützten Platine. Ubuntu Desktop 26.10 und Kali gibt es nicht für den Zero 2 W, und Ubuntu Desktop wird nur für Raspberry Pi 5 und 4B veröffentlicht – die genaue Übersicht steht in :doc:`/compatible_os`.
 

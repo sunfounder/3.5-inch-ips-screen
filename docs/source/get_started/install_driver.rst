@@ -7,14 +7,14 @@
 3. Treiber installieren
 =============================================
 
-Der Bildschirm braucht einen Treiber, bevor er etwas anzeigen kann. SunFounder stellt ein Installationsskript bereit, das unter **Raspberry Pi OS**, **Ubuntu** und **Kali Linux** funktioniert: Es erkennt System und Kernel, lädt den passenden Treiber, installiert ihn und schreibt die Konfiguration. Zusätzlich wird das Werkzeug ``sf-tft`` installiert, mit dem Sie später den Touch kalibrieren, den Bildschirm drehen, einen Selbsttest ausführen oder alles deinstallieren können.
+Der Bildschirm braucht einen Treiber, bevor er etwas anzeigen kann. SunFounder stellt ein Installationsskript bereit, das unter **Raspberry Pi OS**, **Ubuntu**, **Kali Linux** und **RetroPie** funktioniert: Es erkennt System und Kernel, lädt den passenden Treiber, installiert ihn und schreibt die Konfiguration. Zusätzlich wird das Werkzeug ``sf-tft`` installiert, mit dem Sie später den Touch kalibrieren, den Bildschirm drehen, einen Selbsttest ausführen oder alles deinstallieren können.
 
 Vorbereitung
 ------------
 
 #. Schalten Sie den Raspberry Pi aus.
 #. Stecken Sie den Bildschirm auf die 40-polige GPIO-Leiste und drücken Sie ihn vollständig fest.
-#. Schalten Sie den Raspberry Pi wieder ein und starten Sie **Raspberry Pi OS**, **Ubuntu** oder **Kali Linux**.
+#. Schalten Sie den Raspberry Pi wieder ein und starten Sie **Raspberry Pi OS**, **Ubuntu**, **Kali Linux** oder **RetroPie** (unter RetroPie mit **F4** EmulationStation verlassen und ein Terminal öffnen).
 
 Während der Installation muss der Raspberry Pi mit dem Internet verbunden sein, denn das Skript lädt den Treiber herunter.
 
@@ -35,7 +35,26 @@ Treiber installieren
 
       curl -sSL https://raw.githubusercontent.com/sunfounder/sunfounder-tft35ips/main/install.sh | sudo bash
 
-#. Warten Sie, bis das Skript fertig ist. Es erkennt System und Kernel, lädt den passenden Treiber und schreibt die Konfiguration. Während des Laufs müssen Sie nichts eingeben.
+   Wenn ``sudo`` nach einem Passwort fragt, geben Sie das Passwort Ihres Raspberry Pi ein (bei der Eingabe wird nichts angezeigt) und drücken Sie **Enter**. Danach fragt das Skript, welches Display Sie haben:
+
+   .. code-block:: text
+
+      [sudo] password for daisy:
+
+      Which display do you have? (see the silkscreen)
+        1) MHS-3.5inch Display-IPS  [default]
+        2) MHS-3.5inch Display
+
+   Drehen Sie den Bildschirm um und lesen Sie den Aufdruck auf der Rückseite:
+
+   * **MHS-3.5inch Display-IPS** – die blaue Platine links → geben Sie ``1`` ein. Option 1 ist der Standard, Sie können also auch einfach **Enter** drücken.
+   * **MHS-3.5inch Display** – die schwarze Platine rechts → geben Sie ``2`` ein und drücken Sie **Enter**.
+
+   .. image:: img/ips_tft_screen.png
+      :width: 85%
+      :align: center
+
+#. Warten Sie, bis das Skript fertig ist. Es erkennt System und Kernel, lädt den passenden Treiber und schreibt die Konfiguration. Abgesehen von der Frage oben müssen Sie während des Laufs nichts eingeben.
 
 #. Am Ende fragt das Skript, ob neu gestartet werden soll. Geben Sie ``y`` ein und drücken Sie **Enter**; der Raspberry Pi startet selbst neu.
 

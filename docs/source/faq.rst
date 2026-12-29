@@ -19,12 +19,12 @@ Wie öffne ich ein Terminal auf dem Raspberry Pi?
 
 Alle Befehle dieser Anleitung werden in dieses Terminalfenster eingegeben: kopieren, einfügen, **Enter** drücken.
 
-Funktioniert dieser Bildschirm mit Ubuntu und Kali Linux?
----------------------------------------------------------
+Funktioniert dieser Bildschirm mit Ubuntu, Kali Linux oder RetroPie?
+--------------------------------------------------------------------
 
-Der einheitliche Treiber unterstützt **Raspberry Pi OS**, **Ubuntu for Raspberry Pi** und **Kali Linux**.
+Der einheitliche Treiber unterstützt **Raspberry Pi OS**, **Ubuntu for Raspberry Pi**, **Kali Linux** und **RetroPie**.
 
-Alle getesteten Systeme sind 64 Bit. Raspberry Pi OS (Trixie Desktop / Lite, Bookworm Desktop) läuft auf jeder unterstützten Platine. Ubuntu Desktop 26.10 gibt es nur für Raspberry Pi 5 und 4B, und weder Ubuntu noch Kali sind für den Zero 2 W verfügbar. Die vollständige Übersicht steht in :doc:`/compatible_os`.
+Alle getesteten Systeme sind 64 Bit. Raspberry Pi OS (Trixie Desktop / Lite, Bookworm Desktop) läuft auf jeder unterstützten Platine. RetroPie läuft auf Raspberry Pi 4B, 3B / 3B+ und Zero 2 W – es basiert auf Raspberry Pi OS, verwenden Sie also denselben Installationsbefehl (**F4** beendet EmulationStation und öffnet ein Terminal); für Raspberry Pi 5 gibt es kein RetroPie. Ubuntu Desktop 26.10 gibt es nur für Raspberry Pi 5 und 4B, und weder Ubuntu noch Kali sind für den Zero 2 W verfügbar. Die vollständige Übersicht steht in :doc:`/compatible_os`.
 
 Ich nutze ein System, das nicht in der Liste steht. Funktioniert der Bildschirm?
 --------------------------------------------------------------------------------

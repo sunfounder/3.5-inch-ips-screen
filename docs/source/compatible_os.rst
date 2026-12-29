@@ -31,6 +31,11 @@ These are the results of our tests with the 64-bit images:
      - ✔
      - ✔
      - ✔
+   * - RetroPie
+     - ✘
+     - ✔
+     - ✔
+     - ✔
    * - Kali Linux 2026.3 (X11 desktop)
      - ✔
      - ✔
@@ -44,6 +49,7 @@ These are the results of our tests with the 64-bit images:
 
 .. note::
 
+   * **RetroPie** works on Raspberry Pi 4B, 3B / 3B+ and Zero 2 W — there is no RetroPie for Raspberry Pi 5. RetroPie is built on Raspberry Pi OS, so use the same install command; press **F4** on a keyboard first to exit EmulationStation and get a terminal.
    * Other systems and versions have not been tested. If the screen does not work on yours, send us your system and kernel version — see :doc:`/faq`.
    * The Raspberry Pi needs internet access while the driver is installed.
 
@@ -53,6 +59,7 @@ Which One Should I Choose?
 * **First time with a Raspberry Pi?** Use **Raspberry Pi OS Trixie Desktop (64-bit)**. Everything in this guide is written with that system in mind.
 * **Need a very light system without a desktop?** Use **Trixie Lite**. The screen then shows the console.
 * **Ubuntu or Kali user?** Ubuntu Desktop works on Raspberry Pi 5 and 4B; Kali also works on the 3B / 3B+, but not on the Zero 2 W. On Kali only one screen can be used at a time.
+* **Building a retro console with RetroPie?** RetroPie works on Raspberry Pi 4B, 3B / 3B+ and Zero 2 W (not on Raspberry Pi 5) — use the official RetroPie image for your board and the same install command.
 
 Next Steps
 -------------

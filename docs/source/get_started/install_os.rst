@@ -25,6 +25,7 @@ This guide applies only to the models and OS versions listed below. Using other 
   - **Bookworm Desktop (64-bit)**
   - **Kali Linux (64-bit)**
   - **Ubuntu Desktop 26.10 (64-bit)**
+  - **RetroPie** (Raspberry Pi 4B, 3B / 3B+ and Zero 2 W only — there is no RetroPie image for Raspberry Pi 5; use the official RetroPie image for your board instead of Raspberry Pi Imager)
 
 Raspberry Pi OS works on every supported board. Ubuntu Desktop 26.10 and Kali are not available for the Zero 2 W, and Ubuntu Desktop is only published for Raspberry Pi 5 and 4B — see the matrix in :doc:`/compatible_os`.
 

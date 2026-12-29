@@ -7,14 +7,14 @@
 3. Install the Driver
 =============================================
 
-The screen needs a driver before it can show anything. SunFounder provides one installer that works on **Raspberry Pi OS**, **Ubuntu**, and **Kali Linux**: it detects your system and kernel, downloads the matching driver, installs it, and writes the configuration. It also adds a small tool called ``sf-tft``, which you can use later for touch calibration, rotation, self-check, and uninstall.
+The screen needs a driver before it can show anything. SunFounder provides one installer that works on **Raspberry Pi OS**, **Ubuntu**, **Kali Linux**, and **RetroPie**: it detects your system and kernel, downloads the matching driver, installs it, and writes the configuration. It also adds a small tool called ``sf-tft``, which you can use later for touch calibration, rotation, self-check, and uninstall.
 
 Before You Start
 ----------------
 
 #. Power off the Raspberry Pi.
 #. Plug the screen onto the 40-pin GPIO header and press it down until it is fully seated.
-#. Power the Raspberry Pi back on and boot into **Raspberry Pi OS**, **Ubuntu**, or **Kali Linux**.
+#. Power the Raspberry Pi back on and boot into **Raspberry Pi OS**, **Ubuntu**, **Kali Linux**, or **RetroPie** (on RetroPie, press **F4** to leave EmulationStation and open a terminal).
 
 .. image:: img/connect_all_rpios.jpg
    :width: 600
@@ -39,7 +39,26 @@ Install the Driver
 
       curl -sSL https://raw.githubusercontent.com/sunfounder/sunfounder-tft35ips/main/install.sh | sudo bash
 
-#. Wait until the script finishes. It detects your system and kernel, downloads the matching driver, and writes the configuration. You do not need to type anything while it runs.
+   If ``sudo`` asks for a password, enter the password of your Raspberry Pi (nothing is shown while you type) and press **Enter**. The installer then asks which display you have:
+
+   .. code-block:: text
+
+      [sudo] password for daisy:
+
+      Which display do you have? (see the silkscreen)
+        1) MHS-3.5inch Display-IPS  [default]
+        2) MHS-3.5inch Display
+
+   Flip the screen over and read the silkscreen on the back:
+
+   * **MHS-3.5inch Display-IPS** — the blue board on the left → type ``1``. Option 1 is the default, so you can also just press **Enter**.
+   * **MHS-3.5inch Display** — the black board on the right → type ``2`` and press **Enter**.
+
+   .. image:: img/ips_tft_screen.png
+      :width: 85%
+      :align: center
+
+#. Wait until the script finishes. It detects your system and kernel, downloads the matching driver, and writes the configuration. Apart from the question above, you do not need to type anything while it runs.
 
 #. At the end the script asks whether to reboot. Type ``y`` and press **Enter**; the Raspberry Pi restarts by itself.
 

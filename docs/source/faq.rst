@@ -9,7 +9,7 @@ FAQ
 --------------------------------------
 
 Raspberry Pi 5、Raspberry Pi 4 Model B、Raspberry Pi 3B / 3B+、Raspberry Pi Zero 2 W です。  
-検証済みの組み合わせは :``/compatible_os`` をご覧ください。
+検証済みの組み合わせは :doc:`/compatible_os` をご覧ください。
 
 Raspberry Pi でターミナルを開くには？
 -------------------------------------
@@ -19,17 +19,17 @@ Raspberry Pi でターミナルを開くには？
 
 このマニュアルのコマンドはすべてこのターミナルに入力します。コピーして貼り付け、**Enter** を押してください。
 
-Ubuntu や Kali Linux でも使えますか？
--------------------------------------
+Ubuntu、Kali Linux、RetroPie でも使えますか？
+---------------------------------------------
 
-統合ドライバーは **Raspberry Pi OS** 、**Ubuntu for Raspberry Pi** 、**Kali Linux** に対応しています。
+統合ドライバーは **Raspberry Pi OS** 、**Ubuntu for Raspberry Pi** 、**Kali Linux** 、**RetroPie** に対応しています。
 
-テストしたシステムはすべて 64 ビットです。Raspberry Pi OS（Trixie Desktop / Lite、Bookworm Desktop）はすべての対応ボードで動作します。Ubuntu Desktop 26.10 は Raspberry Pi 5 と 4B 用のみ、Ubuntu と Kali は Zero 2 W では使えません。詳しくは :``/compatible_os`` をご覧ください。
+テストしたシステムはすべて 64 ビットです。Raspberry Pi OS（Trixie Desktop / Lite、Bookworm Desktop）はすべての対応ボードで動作します。RetroPie は Raspberry Pi 4B、3B / 3B+、Zero 2 W で動作します（Raspberry Pi OS ベースなので同じインストールコマンドを使います。**F4** で EmulationStation を終了してターミナルを開きます）。Raspberry Pi 5 用の RetroPie はありません。Ubuntu Desktop 26.10 は Raspberry Pi 5 と 4B 用のみ、Ubuntu と Kali は Zero 2 W では使えません。詳しくは :doc:`/compatible_os` をご覧ください。
 
 一覧にないシステムを使っています。動作しますか？
 ----------------------------------------------------
 
-検証したのは :``/compatible_os`` に載っている 64 ビットイメージのみです。ほかのシステムやバージョンでも動作する可能性はありますが、保証はできません。
+検証したのは :doc:`/compatible_os` に載っている 64 ビットイメージのみです。ほかのシステムやバージョンでも動作する可能性はありますが、保証はできません。
 
 画面が動作しない場合は、OS とカーネルのバージョンをお知らせください。ターミナルで次を実行します:
 
@@ -77,7 +77,7 @@ HDMI モニターと同時に使えますか？
 画面の向きがおかしいのは？
 --------------------------
 
-画面は出荷時に 180°（横長）の向きになっています。デスクトップの設定、``wlr-randr`` 、または ``config.txt`` のオーバーレイパラメーターで回転してください。コマンドと値は :``screen_rotation`` をご覧ください。
+画面は出荷時に 180°（横長）の向きになっています。デスクトップの設定、``wlr-randr`` 、または ``config.txt`` のオーバーレイパラメーターで回転してください。コマンドと値は :ref:`screen_rotation` をご覧ください。
 
 タッチ位置がずれる場合は？
 --------------------------
@@ -88,7 +88,7 @@ HDMI モニターと同時に使えますか？
 
    sudo sf-tft calibrate
 
-黄色い十字を左上、右上、左下、右下の順に 4 つタップし、テスト画面で **Done** をタップします。詳しくは :``touch_calibration`` をご覧ください。
+黄色い十字を左上、右上、左下、右下の順に 4 つタップし、テスト画面で **Done** をタップします。詳しくは :ref:`touch_calibration` をご覧ください。
 
 キャリブレーション画面が表示されない場合は？
 --------------------------------------------
@@ -116,7 +116,7 @@ GNOME はタッチイベントを別のディスプレイに送ることがあ�
 ---------------------------------------------------------------------
 
 * Raspberry Pi がインターネットに接続されているか確認してください。
-* インストールスクリプトは ``git`` を自動でインストールしますが、``curl`` は事前に必要です（:``install_driver`` 参照）。
+* インストールスクリプトは ``git`` を自動でインストールしますが、``curl`` は事前に必要です（:ref:`install_driver` 参照）。
 * ネットワークが制限されている場合は、先に ``sudo apt update`` を実行してから再試行してください。
 
 ドライバーをアンインストールするには？
@@ -150,7 +150,7 @@ GNOME はタッチイベントを別のディスプレイに送ることがあ�
 
 * **The term 'ssh' is not recognized...（Windows）**
 
-  * OpenSSH がインストールされていません。手動でインストールするか（:``openssh_powershell`` 参照）、サードパーティ製の SSH クライアントを使ってください（:``login_windows`` 参照）。
+  * OpenSSH がインストールされていません。手動でインストールするか（:ref:`openssh_powershell` 参照）、サードパーティ製の SSH クライアントを使ってください（:ref:`login_windows` 参照）。
 
 * **Permission denied (publickey,password)**
 

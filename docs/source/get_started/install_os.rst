@@ -32,8 +32,9 @@ Raspberry Pi には内部ストレージがないため、**microSD カード** 
   - **Bookworm Desktop** （|link_bookwarm_250513|）
   - **Kali Linux**
   - **Ubuntu Desktop 26.10**
+  - **RetroPie** （Raspberry Pi 4B、3B / 3B+、Zero 2 W のみ。Raspberry Pi 5 用の RetroPie イメージはありません。Raspberry Pi Imager ではなく、お使いのボード用の公式 RetroPie イメージを使ってください）
 
-    Raspberry Pi OS はすべての対応ボードで動作します。Ubuntu Desktop 26.10 と Kali は Zero 2 W 用がなく、Ubuntu Desktop は Raspberry Pi 5 と 4B 用のみ提供されています。詳しい組み合わせは :``/compatible_os`` をご覧ください。
+    Raspberry Pi OS はすべての対応ボードで動作します。Ubuntu Desktop 26.10 と Kali は Zero 2 W 用がなく、Ubuntu Desktop は Raspberry Pi 5 と 4B 用のみ提供されています。詳しい組み合わせは :doc:`/compatible_os` をご覧ください。
 
 必要な部品
 ------------------------------
@@ -83,7 +84,7 @@ Raspberry Pi には内部ストレージがないため、**microSD カード** 
 
    .. tip::
 
-      ボードによって選べる OS は異なります。目的の版がない場合は :``/compatible_os`` の検証済みの組み合わせを確認してください。迷ったら Raspberry Pi OS を選べば、すべての対応モデルで動作します。
+      ボードによって選べる OS は異なります。目的の版がない場合は :doc:`/compatible_os` の検証済みの組み合わせを確認してください。迷ったら Raspberry Pi OS を選べば、すべての対応モデルで動作します。
 
 #. **Choose Storage** で microSD カードを選びます。
 

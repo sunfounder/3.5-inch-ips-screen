@@ -15,7 +15,7 @@
 * **Raspberry Pi**
 
   * **対応モデル**: Raspberry Pi 5、Raspberry Pi 4 Model B、Raspberry Pi 3B / 3B+、Raspberry Pi Zero 2 W
-  * その他のモデル（Raspberry Pi Zero、Pi 1、Pi 2 など）は正式にはサポートしていません。詳しくは :``/compatible_os`` をご覧ください。
+  * その他のモデル（Raspberry Pi Zero、Pi 1、Pi 2 など）は正式にはサポートしていません。詳しくは :doc:`/compatible_os` をご覧ください。
 
   .. image:: img/need_pi.jpg
 
